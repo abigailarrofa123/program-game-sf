@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phaser 2D Fighter - Street Fighter Edition</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/phaser@3.60.0/dist/phaser.min.js"></script>
+    <script>
+        window.onerror = function(msg, source, lineno, colno, error) {
+            var errDiv = document.createElement('div');
+            errDiv.style.cssText = 'position:absolute; top:10px; left:10px; z-index:9999; background:rgba(255,0,0,0.8); color:white; padding:15px; font-family:sans-serif; border-radius:5px; max-width:80%;';
+            errDiv.innerHTML = '<b>GAME CRASHED:</b><br>' + msg + '<br>Line: ' + lineno;
+            document.body.appendChild(errDiv);
+        };
+    </script>
+</head>
+<body>
+    <div id="game-container"></div>
+    <script src="main.js"></script>
+</body>
+</html>
